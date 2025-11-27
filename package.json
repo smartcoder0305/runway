@@ -1,0 +1,24 @@
+{
+  "name": "runway-text-to-video",
+  "version": "1.0.0",
+  "description": "Text-to-video generation using Runway API with veo3.1_fast model",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "generate": "node index.js"
+  },
+  "keywords": [
+    "runway",
+    "text-to-video",
+    "ai",
+    "video-generation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@runwayml/sdk": "^1.0.0",
+    "dotenv": "^16.3.1"
+  }
+}
+
